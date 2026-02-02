@@ -57,3 +57,7 @@ mvn allure:serve
 ## Автор
 
 Fayzulla
+
+## Версия
+
+- v1.0.0 - Initial release
